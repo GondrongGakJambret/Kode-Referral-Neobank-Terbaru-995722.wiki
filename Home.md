@@ -1,5 +1,7 @@
 [UNRAS](https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.unras.com%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAAR1o6w_0Mx8YsigV7-2sEBcggBKQenRMJ1OICJINMbDQvGHkFpH2PrsWgf0_aem_pKlYpPTaT_1__z-xgKElKQ&h=AT3BX1QWjpwdmfxu9wJdlVNv8_KG_ZXgLOnmuC0e5MTailkoSQ5ThvkZw12ViIekE633-rKDsonUYpSgZMZ8nnVWLbiMuNhrawwUWmg-yt73ZMriQY9Uwt3CZKhbqXhgQ23C_A) - Apa kalian pernah dengar aplikasi Bank Digital? Tentu saja, banyak sekali bank yang telah memiliki aplikasi digital mereka. Tapi apa kalian pernah dengar tentang Bank Digital? Nah, penasaran kan. Kali ini unras akan membahas tentang bank digital yang ada di Indonesia. Siapa lagi kalau bukan Neobank.
 
+[mommy web](https://web-mom.com/) [Buy baby car seat cheap](https://web-mom.com/shopping/toddler-and-baby-car-seat-for-traveling/)
+
 Pernah kalian dengar neobank? Tentunya sulit untuk tidak pernah mendengar neobank, kenapa? Karena dengan maraknya orang yang daftar neobank, serta penawaran dan promo seperti undang teman dapat uang, kode referral neobank, atau pakai dan dapat cashback, aplikasi Neobank dari BNC dengan cepat menjadi primadona di mata masyarakat Indonesia.
 
 Ada banyak sekali yang di tawarkan oleh neobank, dari segi keuntungan, fitur, dan masih banyak lagi. Untuk kalian yang penasaran, bisa **mendaftar neobank dengan kode referral 995722** agar kalian mendapatkan banyak manfaat dari neobank.
